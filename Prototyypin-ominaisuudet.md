@@ -1,7 +1,8 @@
-#Täytyy olla
+#Barebone (Täytyy olla)
 - Pelaajan liikkuminen
 - Vihollinen tunnistaa pelaajan ja ampuu sitä kohden (raycast tai fyysinen objekti)
 - Pelin aloitus ja lopetus
+- Erilaisia vihollisia
 - Jokinlainen mappi pelille
 - Pelaajalla useita aseita/ampumismoodeja/tavaroita
 

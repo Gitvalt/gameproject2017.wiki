@@ -1,2 +1,2 @@
 #Siirry paikasta A paikkaan B
-#Survive a wave of enemies
+#Survive a wave of enemies (jos ehtii)

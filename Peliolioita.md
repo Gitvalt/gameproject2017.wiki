@@ -5,6 +5,9 @@
 - Stealth?
 - powerupit/Inventory? 
 
+#Esteitä
+
+
 #Viholliset
 
 ##Lähelle näkevä vihollinen

@@ -1,5 +1,6 @@
 #Projektin tavoite
 Tehdään generiinen fps-ammutapeli. Luodaan dokumentaatiota projektista ja tehdään prototyyppi.
+Mahdollisesti moninpeliominaisuus.
 
 
 Käytetyt työkalut:

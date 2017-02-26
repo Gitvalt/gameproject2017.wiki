@@ -9,7 +9,7 @@ Animaatioita ja 3d-malleja ei pakosti tarvitse käyttää. Esim. animaatioiden s
 - Stealth?
 - powerupit/Inventory?
   - Kranaatit?
-  - 
+  
 
 #Esteitä
 

@@ -1,5 +1,7 @@
 Animaatioita ja 3d-malleja ei pakosti tarvitse käyttää. Esim. animaatioiden sijasta niitä voidaan kuvata vihollisen värin muuttamisella (punainen --> pelaaja on huomattu, sininen --> pelaaja on kadotettu, valkoinen --> odotetaan käskyä).
 
+# Hahmoitelma olioista:
+![https://github.com/Gitvalt/gameproject2017/blob/master/gameobject.PNG](https://github.com/Gitvalt/gameproject2017/blob/master/gameobject.PNG)
 
 #Pelaajat
 - Pelaajalla tietty määrä elämää. Elämää ei voida palauttaa?

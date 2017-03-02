@@ -7,10 +7,11 @@
 - Pelaajalla useita aseita/ampumismoodeja/tavaroita
 
 #Olisi kiva olla olemassa
-- Pelaajalle jokin modelli ja sille animaatiota?
+- Pelin tallennus ja lataus
 - Pelin statistiikan mittausta (kauan kesti objektiiviin saapumisessa, paljonko elämääjäljellä, paljon vihollisia tappettiin)
+- Pelaajalle jokin modelli ja sille animaatiota?
+
 
 #Jos ehditään
 - multiplayerin testausta
 - parempia textuureita
-- 

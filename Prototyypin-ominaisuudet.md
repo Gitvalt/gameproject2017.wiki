@@ -8,7 +8,8 @@
 
 #Olisi kiva olla olemassa
 - Pelin tallennus ja lataus
-- Pelin statistiikan mittausta (kauan kesti objektiiviin saapumisessa, paljonko elämääjäljellä, paljon vihollisia tappettiin)
+   - Saavutukset?
+   - Pelin statistiikan mittausta (kauan kesti objektiiviin saapumisessa, paljonko elämääjäljellä, paljon vihollisia tappettiin)
 - Pelaajalle jokin modelli ja sille animaatiota?
 
 

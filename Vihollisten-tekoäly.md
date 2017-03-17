@@ -1,0 +1,1 @@
+Kuva esimerkki tekoälystä

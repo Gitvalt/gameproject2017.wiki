@@ -6,6 +6,6 @@ Pelin koodi kirjoitetaan C#-ohjelmointikielellä.
 
 Käytetyt työkalut:
 - Versionhallinta Github
-- Pelimoottori, Unity 5.5.1f1
+- Pelimoottori, Unreal engine 4.15
 - 3D-mallinnus, Blender
 - Piirto-ohjelma, Krita

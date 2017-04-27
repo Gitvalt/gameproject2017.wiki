@@ -1,4 +1,4 @@
-#Barebone (Täytyy olla)
+# Barebone (Täytyy olla)
 - Pelaajan liikkuminen
 - Vihollinen tunnistaa pelaajan ja ampuu sitä kohden (raycast tai fyysinen objekti)
 - Pelin aloitus ja lopetus
@@ -6,13 +6,13 @@
 - Jokinlainen mappi pelille
 - Pelaajalla useita aseita/ampumismoodeja/tavaroita
 
-#Olisi kiva olla olemassa
+# Olisi kiva olla olemassa
 - Pelin tallennus ja lataus
    - Saavutukset?
    - Pelin statistiikan mittausta (kauan kesti objektiiviin saapumisessa, paljonko elämääjäljellä, paljon vihollisia tappettiin)
 - Pelaajalle jokin modelli ja sille animaatiota?
 
 
-#Jos ehditään
+# Jos ehditään
 - multiplayerin testausta
 - parempia textuureita

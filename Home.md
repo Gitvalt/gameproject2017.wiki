@@ -16,3 +16,5 @@ Welcome to the gameproject2017 wiki!
 
 
 [Prototyypin-ominaisuudet](https://github.com/Gitvalt/gameproject2017/wiki/Prototyypin-ominaisuudet)
+
+![Paaruutu](http://student.labranet.jamk.fi/~K1967/gameprogramming/peliprojo/main_screen.PNG)
